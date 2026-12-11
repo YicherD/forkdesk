@@ -1,0 +1,29 @@
+# Build outputs
+*.exe
+*.exe~
+*.dll
+*.syso
+!rsrc_windows_amd64.syso
+
+# Go
+*.test
+*.out
+/go.work
+/go.work.sum
+
+# Local scratch / personal files
+*~
+参考*.go
+任务概述.md
+方案_*.md
+测试图片*
+匿名图片*
+*.jpg
+*.png
+!internal/ui/assets/app_icon.png
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
